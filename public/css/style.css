@@ -1,0 +1,163 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+    }
+    
+    /* BODY */
+    
+    body{
+    width:100%;
+    min-height:100vh;
+    }
+    
+    /* NAVBAR */
+    
+    .navbar{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    background:white;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    }
+    
+    .logo{
+    font-size:24px;
+    font-weight:bold;
+    color:#ff3d3d;
+    }
+    
+    .menu{
+    list-style:none;
+    display:flex;
+    gap:30px;
+    }
+    
+    .menu li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    transition:0.3s;
+    }
+    
+    .menu li a:hover{
+    color:#ff3d3d;
+    }
+    
+    .login-btn{
+    background:#ff3d3d;
+    color:white !important;
+    padding:8px 20px;
+    border-radius:20px;
+    }
+    
+    .login-btn:hover{
+    background:#e62e2e;
+    }
+    
+    /* HERO */
+    
+    .hero{
+    width:100%;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(120deg,#ff7a18,#ff3d3d);
+    color:white;
+    padding-top:80px;
+    }
+    
+    .hero h1{
+    font-size:48px;
+    margin-bottom:20px;
+    }
+    
+    .hero p{
+    font-size:18px;
+    margin-bottom:30px;
+    }
+    
+    .btn{
+    background:white;
+    color:#ff3d3d;
+    padding:12px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+    }
+    
+    .btn:hover{
+    transform:scale(1.1);
+    }
+    
+    /* LOGIN REGISTER */
+    
+    .auth-container{
+    width:350px;
+    margin:120px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+    text-align:center;
+    }
+    
+    .auth-container input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    }
+    
+    /* MOBILE */
+    
+    .menu-toggle{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+    }
+    
+    @media(max-width:768px){
+    
+    .navbar{
+    padding:15px 25px;
+    }
+    
+    .menu{
+    position:absolute;
+    top:70px;
+    right:20px;
+    background:white;
+    flex-direction:column;
+    width:200px;
+    padding:20px;
+    display:none;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    border-radius:8px;
+    }
+    
+    .menu.active{
+    display:flex;
+    }
+    
+    .menu-toggle{
+    display:block;
+    }
+    
+    .hero h1{
+    font-size:32px;
+    }
+    
+    }
