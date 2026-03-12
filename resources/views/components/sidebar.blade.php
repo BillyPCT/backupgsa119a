@@ -21,7 +21,7 @@ Produk
 </li>
 
 <li>
-<a href="/berita">
+<a href="/dashboard/berita">
 <i class="fa fa-money-bill"></i>
 Berita
 </a>

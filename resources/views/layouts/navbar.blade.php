@@ -8,6 +8,7 @@
 
 <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 <link rel="stylesheet" href="{{ asset('css/auth.css') }}">
+<link rel="stylesheet" href="{{ asset('css/berita.css') }}">
 
 </head>
 
@@ -19,7 +20,7 @@
 
 <ul class="menu">
 <li><a href="/">Home</a></li>
-<li><a href="#">Berita</a></li>
+<li><a href="/pageberita">Berita</a></li>
 <li><a href="/login">Login</a></li>
 </ul>
 
