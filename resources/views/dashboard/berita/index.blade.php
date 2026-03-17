@@ -5,8 +5,8 @@
 @section('content')
 
 <h2>Data Berita</h2>
-
-<a href="/dashboard/berita/create" class="btn">Tambah Berita</a>
+Berita
+<a href="/dashboard/berita/create" class="btn"> /Tambah Berita</a>
 
 <table border="1" width="100%" cellpadding="10">
 <tr>
@@ -27,12 +27,15 @@
 <td>
 <img src="/foto/{{ $d->fotoberita }}" width="100">
 </td>
-
-<td>
-<a href="/dashboard/berita/edit/{{ $d->id_berita }}">Edit</a>
-<a href="/dashboard/berita/delete/{{ $d->id_berita }}">Delete</a>
+<td class="action-buttons">
+    <a href="/dashboard/berita/edit/{{ $d->id_berita }}" class="btn-icon btn-edit" title="Edit Data">
+        <i class="fa-solid fa-pen-to-square"></i>
+    </a>
+    
+    <a href="/dashboard/berita/delete/{{ $d->id_berita }}" class="btn-icon btn-delete" title="Hapus Data" onclick="return confirm('Yakin ingin menghapus data ini?')">
+        <i class="fa-solid fa-trash-can"></i>
+    </a>
 </td>
-
 </tr>
 
 @endforeach
